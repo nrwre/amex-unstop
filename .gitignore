@@ -1,0 +1,11 @@
+# raw competition data — not included (proprietary + too large)
+*_data.csv
+*_submission*.xlsx
+*_template.xlsx
+pdf_dump.txt
+*.DOC
+
+# python
+__pycache__/
+*.pyc
+.env
